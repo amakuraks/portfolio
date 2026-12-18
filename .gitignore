@@ -1,0 +1,4 @@
+node_modules
+dist
+# Source CVs and raw photo contain phone, email and photo GPS data: never commit them
+docs/
